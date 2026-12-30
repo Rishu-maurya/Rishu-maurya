@@ -1,110 +1,160 @@
 # Hi, I'm Rishab👋
 
-### Full Stack Developer | MERN Stack
+### 💻 Full Stack Developer | MERN Stack Developer
 
-I build responsive and user-friendly web applications, focusing on practical solutions and clean development.
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Currently exploring new technologies, strengthening my full-stack development skills, and building projects that solve real-world problems.
+I'm a Full Stack Developer passionate about building responsive, user-friendly and functional web applications.
 
-- 💻 Working with JavaScript, React.js and Node.js
-- 🚀 Building full-stack applications using MongoDB and Express.js
-- 🌱 Continuously learning and improving through hands-on projects
-- 🎯 Interested in Full Stack Developer opportunities and collaboration
+- 🔭 Working on real-world web development projects.
+- 🌱 Improving my skills in MERN Stack Development.
+- 💻 Interested in building scalable web applications.
+- 🎯 Looking for Full Stack Developer opportunities.
+- ⚡ Always learning, building and exploring new technologies.
+
+<br clear="right"/>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://rishabportfolio-394.netlify.app/](https://rishabportfolio-394.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Rishu-maurya](https://github.com/Rishu-maurya)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://discord.gg/DBF4QVuCR](https://discord.gg/DBF4QVuCR)">
-&#x20;   \<img src="[https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/lazy_dev.i](https://instagram.com/lazy_dev.i)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:krishab394\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+<a href="https://rishabportfolio-394.netlify.app/" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/Rishu-maurya" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://discord.gg/DBF4QVuCR" target="_blank">
+<img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+<a href="https://instagram.com/lazy_dev.i" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="mailto:krishab394@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
 
 ---
 
-## 💻 Tech Stack
+## 💻 Tech Stack & Tools
 
-**Frontend Development**
+### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)" />
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark"/>
+</p>
 
-**Backend Development**
+<p>
+<img src="https://img.shields.io/badge/Context_API-000000?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,python&theme=dark](https://skillicons.dev/icons?i=nodejs,express,python\&theme=dark)" />
-\</p>
+### Backend Development
 
-**Database**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,django&theme=dark"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb&theme=dark](https://skillicons.dev/icons?i=mongodb\&theme=dark)" />
-\</p>
+### Databases
 
-**Programming Languages & Tools**
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,java,git,github,vscode,postman,npm&theme=dark](https://skillicons.dev/icons?i=c,java,git,github,vscode,postman,npm\&theme=dark)" />
-\</p>
+### Programming Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,java,python,js&theme=dark"/>
+</p>
+
+### Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vite&theme=dark"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 🛒 ShopVerse
 
-Full-stack e-commerce application built with the MERN stack.
+**Full Stack E-Commerce Application**
 
 - Product browsing and management
-- User authentication and authorization
-- Role-based access control
-- Payment and Cash on Delivery functionality
+- User authentication
+- Role-based authorization
+- Razorpay payment integration
+- Cash on Delivery functionality
 
-[View Source Code →](https://github.com/Rishu-maurya/ShopVerse)
+**Tech:** React, Node.js, Express, MongoDB
+
+<a href="https://github.com/Rishu-maurya/ShopVerse">
+<img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 📰 NewsApp
 
-News application focused on dynamic content and API integration.
+**News Application**
 
-- React-based frontend
-- API integration
 - Dynamic news content
+- API integration
+- React-based interface
 - Backend and REST API development
 
-[View Source Code →](https://github.com/Rishu-maurya/NewsApp)
+**Tech:** React, JavaScript, REST API
+
+<a href="https://github.com/Rishu-maurya/NewsApp">
+<img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Rishu-maurya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Rishu-maurya\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rishu-maurya&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Rishu-maurya\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Rishu-maurya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishu-maurya&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-\<p align="center">   \<img width="65%" src="[https://streak-stats.demolab.com/?user=Rishu-maurya&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=Rishu-maurya\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+<img width="65%" src="https://streak-stats.demolab.com/?user=Rishu-maurya&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Rishu-maurya&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Rishu-maurya\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
-\</p>
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Rishu-maurya&theme=tokyonight&no-frame=true&row=1&column=6"/>
+</p>
 
 ---
 
-\<p align="center">   \<i>Learning continuously. Building consistently. Growing every day.\</i> \</p>
+## 📈 Contribution Activity
 
-\<p align="center">   Thanks for visiting my profile! ⭐ \</p>
+<p align="center">
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rishu-maurya&theme=tokyo-night&hide_border=true"/>
+</p>
+
+---
+
+<p align="center">
+<b>Learning Continuously | Building Consistently | Growing Every Day</b>
+</p>
+
+<p align="center">
+⭐ Thanks for visiting my profile!
+</p>
