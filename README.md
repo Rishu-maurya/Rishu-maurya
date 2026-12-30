@@ -138,7 +138,9 @@ I'm a Full Stack Developer passionate about building responsive, user-friendly a
 ## 🏆 GitHub Achievements
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Rishu-maurya&theme=tokyonight&no-frame=true&row=1&column=6"/>
+  <a href="https://github.com/Rishu-maurya">
+    <img src="https://gitshine.com/trophy?username=Rishu-maurya&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies"/>
+  </a>
 </p>
 
 ---
