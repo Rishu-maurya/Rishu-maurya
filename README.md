@@ -1,144 +1,27 @@
+# 💫 About Me:
+I'm Rishab Kushwaha, a Full Stack Developer focused on building responsive, user-friendly web applications.<br><br>I work with JavaScript, React.js, Node.js, Express.js and MongoDB, and enjoy turning ideas into practical digital solutions.<br><br>Currently improving my development skills through hands-on projects, exploring new technologies and looking for opportunities to contribute to real-world software development.
 
-<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:172554,100:0891B2&height=240&section=header&text=Rishab%20Kushwaha&fontSize=55&fontColor=FFFFFF&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=58&animation=fadeIn" />
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/DBF4QVuCR) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lazy_dev.i) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Rishab Prasad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krishab394@gmail.com) 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;MERN+Stack+Developer;Turning+Ideas+Into+Digital+Experiences;Learning+%7C+Building+%7C+Growing" alt="Typing SVG" />
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Rishu-maurya&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Rishu-maurya&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rishu-maurya&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<br/>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Rishu-maurya&theme=gruvbox_light&no-frame=false&no-bg=true&margin-w=4)
 
-<a href="https://rishabportfolio-394.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/Rishu-maurya">
-<img src="https://img.shields.io/badge/GitHub-Profile-171717?style=for-the-badge&logo=github"/>
-</a>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hey! I'm **Rishab Kushwaha**, an aspiring Full Stack Developer passionate about building modern, responsive and functional web applications.
-
-- 💻 Interested in Full Stack Web Development.
-- 🚀 Building projects using the MERN stack.
-- 🌱 Continuously improving my development skills.
-- 🧩 Enjoy solving problems and learning new technologies.
-- 🎯 Focused on writing clean, maintainable and practical code.
-
-**My philosophy:** Learn continuously. Build consistently. Improve every day.
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Rishu-maurya&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Rishu-maurya&icon=2&color=8)](https://visitcount.itsvg.in)
 
-## ⚡ Tech Stack & Tools
-
-<div align="center">
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" />
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python,django&theme=dark" />
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm&theme=dark" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🛒 ShopVerse
-
-**Full Stack E-Commerce Application**
-
-- Product browsing and management
-- User authentication
-- Role-based authorization
-- Payment integration and COD
-- MERN stack development
-
-<a href="https://github.com/Rishu-maurya/ShopVerse">
-<img src="https://img.shields.io/badge/View_Repository-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%">
-
-### 📰 NewsApp
-
-**News Application**
-
-- News application development
-- API integration
-- React-based frontend
-- Backend development
-- Dynamic content handling
-
-<a href="https://github.com/Rishu-maurya/NewsApp">
-<img src="https://img.shields.io/badge/View_Repository-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rishu-maurya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishu-maurya&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=38BDF8&text_color=E2E8F0"/>
-
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=Rishu-maurya&theme=tokyonight&hide_border=true&background=080B18&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rishu-maurya&bg_color=080B18&color=38BDF8&line=0891B2&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://rishabportfolio-394.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Rishu-maurya">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Open to learning, collaboration and exciting development opportunities.**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:172554,100:0891B2&height=120&section=footer"/>
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
