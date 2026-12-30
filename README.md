@@ -40,37 +40,37 @@ I'm a Full Stack Developer passionate about building responsive, user-friendly a
 
 ## 💻 Tech Stack & Tools
 
-### Frontend Development
+### <h2 align="center">Frontend Development</h2>
 
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark"/>
 </p>
 
-<p>
+<p alin="center">
 <img src="https://img.shields.io/badge/Context_API-000000?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 </p>
 
-### Backend Development
+### <h2 align="center">Backend Development</h2>
 
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express,python,django&theme=dark"/>
 </p>
 
-### Databases
+### <h2 align="center">Databases</h2>
 
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark"/>
 </p>
 
-### Programming Languages
+### <h2 align="center">Programming Languages</h2>
 
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=c,java,python,js&theme=dark"/>
 </p>
 
-### Development Tools
+### <h2 align="center">Development Tools<h2>
 
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vite&theme=dark"/>
 </p>
 
